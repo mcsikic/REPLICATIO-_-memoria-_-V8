@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="210mm" height="297mm" viewBox="0 0 210 297" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple test drawing for REPLICATIO memoria V4 -->
+  <!-- Circle -->
+  <polyline points="100,50 110,52 118,58 124,66 128,75 130,85 130,95 128,105 124,114 118,122 110,128 100,130 90,128 82,122 76,114 72,105 70,95 70,85 72,75 76,66 82,58 90,52 100,50" fill="none" stroke="black" stroke-width="0.5"/>
+  
+  <!-- Triangle -->
+  <polyline points="50,150 100,100 150,150 50,150" fill="none" stroke="black" stroke-width="0.5"/>
+  
+  <!-- Wave -->
+  <polyline points="30,200 40,190 50,200 60,190 70,200 80,190 90,200 100,190 110,200 120,190 130,200 140,190 150,200 160,190 170,200" fill="none" stroke="black" stroke-width="0.5"/>
+  
+  <!-- Spiral -->
+  <polyline points="105,250 110,250 115,252 118,256 120,262 118,268 114,272 108,274 100,274 92,272 86,268 82,262 80,254 82,246 88,240 96,236 106,234 118,236 128,242 136,250 140,260 140,272 136,284 126,292 112,296 96,296" fill="none" stroke="black" stroke-width="0.5"/>
+</svg>
